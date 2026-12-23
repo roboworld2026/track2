@@ -73,7 +73,7 @@ policy, planner, world model, or VLA method that outputs valid actions is welcom
 | Phase 1: Validation | Oct 15 – Nov 23, 2026 | Released `val_seen` and `val_unseen` action sequences | Development & validation testing. Reports both splits; ranks by full-precision `val_unseen` Score. Does not determine awards. |
 | Phase 2: Final Evaluation | Oct 30 – Nov 30, 2026 | Action sequences for held-out test split (3,408 episodes) | Official final test evaluation. Determines final ranking and awards. |
 
-*Updated on Oct 30, 2026: Phase 1 is extended to Monday, November 23, 2026 solely for development and validation testing, and does not determine awards. All teams are eligible to participate in Phase 2 regardless of Phase 1 participation. [Download Phase 2 Test Dataset](https://drive.google.com/drive/folders/1HcSg3qCxriEjsgDLlPWBEz9TbgD5RA7W?usp=drive_link).*
+*Updated on Oct 30, 2026: Phase 1 is extended to Monday, November 23, 2026 solely for development and validation testing, and does not determine awards. All teams are eligible to participate in Phase 2 regardless of Phase 1 participation.*
 
 Both phases use the same six-action JSON contract and Score. Phase 1 and Phase
 2 results are not combined.
@@ -177,7 +177,6 @@ are mounted externally into the container.
 - **HA-R2R**: 16,844 instructions across 90 scenes with multi-human interaction annotations.
 - **HAPS 2.0**: 486 dynamic 3D human motion sequences across 172 activities.
 - **Matterport3D**: Licensed indoor scene assets. Obtain access via the [Matterport3D project](https://niessner.github.io/Matterport/) and place extracted meshes under `$DATA_ROOT/scene_datasets/mp3d/<scan>/<scan>.glb` (see [FAQ Q7](#-frequently-asked-questions)).
-- **Phase 2 Test Dataset**: [Official test instructions and human annotations (Google Drive)](https://drive.google.com/drive/folders/1HcSg3qCxriEjsgDLlPWBEz9TbgD5RA7W?usp=drive_link) for running model inference and evaluation in Phase 2.
 
 ## 🧠 Baseline Model
 
